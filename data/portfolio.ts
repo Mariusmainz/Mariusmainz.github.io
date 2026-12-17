@@ -198,10 +198,10 @@ The 22 nm port requires device reselection and a change of resistor type but no 
   },
   {
     id: 'result-viewer',
-    title: 'Result Viewer – IC Optimize OPUS',
+    title: 'Result Viewer – IC Optimize Odin',
     shortDescription: 'Application for viewing IC simulation results.',
     tags: ['Go', 'Vue', 'Wails', 'IC Design', 'Tooling'],
-    detail: 'Result viewer application for IC Optimize OPUS built with Wails — combining a Go backend with a Vue frontend. Enables engineers to visualize and compare simulation outputs efficiently.',
+    detail: 'Result viewer application for IC Optimize Odin built with Wails — combining a Go backend with a Vue frontend. Enables engineers to visualize and compare simulation outputs efficiently.',
     type: 'professional',
     media: [
       { type: 'image', src: '/Resources/projects/result-viewer-screenshot.png', caption: 'Result Viewer application' },
