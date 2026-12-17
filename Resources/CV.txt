@@ -1,69 +1,122 @@
-CONTACT
-+45 61 69 37 83
-Marius.mainze@gmail.com
-Copenhagen, Denmark
-LinkedIn: www.linkedin.com/in/marius-mainz-elkjær-60664822b
-EDUCATION
-Study Exchange
-HKUST, IC Design Engineering
-Sep 2025 – Dec 2025
-Master’s degree
-DTU, Electrical Engineering
-(Specializing in IC design)
-2024 - Now
-Bachelor’s degree
-DTU, Electrical Engineering
-2020 – 2023
-Military service
-3. Marine squadron, Bornholm
-Aug 2018 – Dec 2018
-Gymnasium
-Roskilde Gymnasium,
-Math A, Music A, Physics B
-2015 – 2018
-SKILLS
-Technical Skills:
-Embedded Systems, PCB Design,
-Test Automation, FPGA
-Software:
-MATLAB, KiCAD, Altium, LTSpice, C,
-C++, Robot Framework,
-OMNeT++, APx, Xilinx Vivado,
-Quartus, Cadence, ORFS
-MARIUS MAINZ
-ELKJÆR
-MSc Student Electrical Engineering
-PROFESSIONAL OVERVIEW:
-Electrical engineering student specializing in IC design. Experienced in
-designing, simulating, and testing electronic systems, with a strong
-foundation in circuit analysis and hardware-aware software development.
-Brings four years of experience working in professional engineering teams as
-student assistant. and a strong interest in startup environments.
-WORK EXPERIENCE:
-Student Assistant
-IC Optimize, Kongens Lyngby | Jul 2025 – Now
-Analog IC design, software development and testing.
-Student Assistant
-Pascal A/S, Herlev | Mar 2022 – Jul 2025
-In charge of automated audio tests of class D audio amplifiers. Primarily focus in
-software R&D department with occasional tasks in hardware design and development.
+Marius Mainz Elkjær
+MSc Electrical Engineering
+Copenhagen, Denmark | +45 61 69 37 83
+Marius.mainze@gmail.com | LinkedIn | Portfolio
+
+Profile
+MSc in Electrical Engineering from DTU with over four years of industry experience within electronics,
+semiconductor engineering and software development. My experience ranges from transistor-level circuit
+design to system-level development, software integration and engineering workflow automation. I am very
+curious, have an entrepreneurial mindset and enjoy solving problems across technical disciplines. I am
+particularly interested in how software, automation and AI can improve engineering processes and enable
+more efficient technology development.
+
+Professional experience
+Application Engineer
+IC Optimize
+
+Jul 2025–Present
+Kongens Lyngby, Denmark
+
+Initially employed as a student assistant, now full-time.
+
+• Develop software tools for automated design optimisation of analog integrated circuits, with primary
+responsibility for the integration framework with Cadence Virtuoso.
+• Develop interfaces between circuit simulation environments and optimisation algorithms, enabling automated simulation, data extraction and design exploration.
+• Develop graphical user interfaces and engineering workflows using SKILL, Go and Vue.
+• Design analog IC testbenches to validate optimisation algorithms and software functionality.
+Student Assistant – R&D
+Pascal A/S (Pascal Audio)
+
+Mar 2022–Jul 2025
+Herlev, Denmark
+
+• Responsible for automated audio testing of high performance Class D amplifiers within R&D.
+• Developed a fully automated Python-based test framework, integrating measurement instruments, hardware control and automated data collection to streamline engineering validation workflows.
+• Designed a PCB for automated GPIO testing and contributed to hardware development.
 Shop Manager
-KiteDanmark, Copenhagen | 2019 – 2022
-Car Rental Agent
-Avis Budget Group, Copenhagen | May 2017 – Jun 2018
-Piccolo
-Piccolo Kino Ro’s Torv, Roskilde | Sep 2015 – Nov 2016
-Professional Projects
-o Fully automated audio test setup mainly written in Python.
-o PCB design of an automated GPIO testing circuit.
-o Autonomous integration of digital blocks in Cadence with use of OpenROAD
-Flow Scripts with a closed PDK for DTU.
-o Frontend SKILL GUI for Virtuoso.
-o Result viewer application for IC Optimize OPUS.
-Personal Projects
-o Automated liquid container with dc motors, internal timer, sensors and trigger
-mechanism.
-o Engagement feedback circuit with LCD display and cloud control.
-o Bachelor thesis: “Protection Algorithms for Loudspeakers”: Investigation of
-dynamic filters for mechanical and thermal protection of loudspeakers using
-DSP.
+KiteDanmark
+Retail management and customer-facing responsibilities.
+
+2019–2022
+Copenhagen, Denmark
+
+Education
+MSc in Electrical Engineering
+Technical University of Denmark (DTU)
+GPA: 10.0 (7-point grading scale).
+Study exchange – IC Design Engineering
+Hong Kong University of Science and Technology (HKUST)
+135,000 DKK received in grants.
+BSc in Electrical Engineering
+Technical University of Denmark (DTU)
+
+2024–2026
+Kongens Lyngby, Denmark
+
+Sep–Dec 2025
+Hong Kong
+
+2020–2023
+Kongens Lyngby, Denmark
+
+1/2
+
+Selected engineering projects
+Master’s thesis – Integrated power management
+DTU / GN Hearing
+
+2026
+Ballerup, Denmark
+
+Safe Start-up for a Multi-Output Switched-Capacitor Ladder DC–DC Converter in 22 nm FD-SOI
+
+• Defined system-level start-up requirements and evaluated four candidate start-up strategies for a fiveoutput switched-capacitor DC–DC converter.
+• Designed a combined passive and OTA-based active pre-charge architecture for reliable start-up under
+load.
+• Implemented the circuit in 28 nm FD-SOI and migrated the design to 22 nm FD-SOI using Cadence
+Virtuoso.
+• Achieved a simulated start-up time of 48 µs at nominal conditions and evaluated device stress, inrush
+current, stability, efficiency and PVT robustness.
+Bachelor’s thesis – Electroacoustics and DSP
+DTU / Pascal Audio
+
+2023
+Herlev, Denmark
+
+Algorithm for Protection of Loudspeakers Using Digital Signal Processing
+
+• Modelled electrodynamic loudspeakers in sealed and bass-reflex enclosures using Thiele-Small parameters and electroacoustic equivalent circuits.
+• Developed a feedforward excursion protection algorithm using biquad filters, dynamic compression and
+Linkwitz-Riley crossover filters.
+• Implemented the algorithm on an Analog Devices ADAU1452 DSP using SigmaStudio and validated
+performance through impedance, sound pressure level (SPL) and total harmonic distortion (THD) measurements.
+• Reduced peak THD from 17% to 4.5% within the 70-85 Hz band in a bass-reflex enclosure at −3 dBFS.
+Digital IC Automated implementation using Open Source Tools
+Automated integration of digital blocks in Cadence using OpenROAD Flow Scripts with a closed process
+design kit (PDK).
+
+Technical skills
+Audio and acoustics Electroacoustic modelling, transducers, DSP, digital filters, dynamic compression,
+Class D amplifiers
+Programming Python, MATLAB, C, C++, SKILL, Go, Vue
+Simulation and testing MATLAB/Simulink, SigmaStudio, Audio Precision APx, Room EQ Wizard, Robot
+Framework, automated hardware testing
+Electronics and IC design Analog IC design, power electronics, Cadence Virtuoso, Spectre, LTspice,
+KiCad, PCB design
+Digital and embedded Embedded systems, FPGA, Vivado, Quartus, OpenROAD Flow Scripts
+Languages Danish and English
+
+Additional experience and interests
+Military service
+3rd Marine Squadron
+
+Aug–Dec 2018
+Bornholm, Denmark
+
+Interests
+Active musician performing in a band, kitesurfing, triathlon and technology entrepreneurship.
+
+2/2
+
+

@@ -57,6 +57,11 @@ export default function Projects() {
                       }`}
                     >
                       {project.title}
+                      {project.period && (
+                        <span className="block mt-1 font-mono text-xs font-normal text-muted leading-relaxed">
+                          {project.period}
+                        </span>
+                      )}
                     </span>
 
                     {/* Type */}
@@ -89,9 +94,11 @@ export default function Projects() {
                       <div className="pl-5 sm:pl-16 pr-5 pb-8 pt-1">
 
                         {/* Detail text */}
-                        <p className="text-muted text-sm leading-relaxed mb-5 max-w-2xl text-justify">
-                          {project.detail ?? project.shortDescription}
-                        </p>
+                        <div className="text-muted text-sm leading-relaxed mb-5 max-w-2xl space-y-4">
+                          {(project.detail ?? project.shortDescription).split('\n\n').map((paragraph, index) => (
+                            <p key={index}>{paragraph}</p>
+                          ))}
+                        </div>
 
                         {/* Tags */}
                         <div className="flex flex-wrap gap-1.5 mb-6">
@@ -139,6 +146,7 @@ export default function Projects() {
                                 <a
                                   key={mi}
                                   href={m.src}
+                                  download={m.download}
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   className="inline-flex items-center gap-2 font-mono text-xs text-accent border border-accent/30 px-4 py-2 hover:bg-accent/10 hover:border-accent/60 transition-colors"

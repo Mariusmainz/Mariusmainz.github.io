@@ -113,6 +113,7 @@ export default function ProjectDrawer({
                           <a
                             key={i}
                             href={m.src}
+                            download={m.download}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center gap-3 border border-border px-4 py-3 font-mono text-sm text-text hover:border-accent hover:text-accent transition-colors group"
